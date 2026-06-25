@@ -15,3 +15,6 @@ I specialize in:
 This repository documents my journey of learning GitHub and improving my web development skills.
 
 Thank you for visiting!
+## Repository Screenshot
+
+![Repository Screenshot](website2.png)
