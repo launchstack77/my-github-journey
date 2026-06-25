@@ -1,2 +1,17 @@
-# my-github-journey
-Learning GitHub while building my web development portfolio.
+# My GitHub Journey
+
+Hi, I'm Srijit.
+
+I'm a freelance Web Designer from Kolkata, India.
+
+I specialize in:
+
+- Shopify
+- WordPress
+- Wix Studio
+- SEO
+- AI Automation
+
+This repository documents my journey of learning GitHub and improving my web development skills.
+
+Thank you for visiting!
